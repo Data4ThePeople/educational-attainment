@@ -47,5 +47,47 @@
     "height": 1377,
     "url": "https://images.prismic.io/data4thepeople/bS5IHb8mOpSwPNdI_01-ba-change-map.png?auto=format,compress",
     "stamp": "568954:1793624000"
+  },
+  "images/v2/01-edu-rise-metros.png": {
+    "id": "FFXfykpfq1XoR4l4",
+    "width": 1600,
+    "height": 1390,
+    "url": "https://images.prismic.io/data4thepeople/FFXfykpfq1XoR4l4_01-edu-rise-metros.png?auto=format,compress",
+    "stamp": "230285:1798495827"
+  },
+  "images/v2/02-coffee-bridge.png": {
+    "id": "cmBOW-JcTyUuiCaW",
+    "width": 1600,
+    "height": 1000,
+    "url": "https://images.prismic.io/data4thepeople/cmBOW-JcTyUuiCaW_02-coffee-bridge.png?auto=format,compress",
+    "stamp": "73007:1798495827"
+  },
+  "images/v2/03-pay-mix-nation.png": {
+    "id": "XIlVmMEEXe4ZO6W6",
+    "width": 1600,
+    "height": 1160,
+    "url": "https://images.prismic.io/data4thepeople/XIlVmMEEXe4ZO6W6_03-pay-mix-nation.png?auto=format,compress",
+    "stamp": "167362:1798495827"
+  },
+  "images/v2/04-pay-mix-metros.png": {
+    "id": "Y46VVIx7CDFDJpnj",
+    "width": 1600,
+    "height": 1250,
+    "url": "https://images.prismic.io/data4thepeople/Y46VVIx7CDFDJpnj_04-pay-mix-metros.png?auto=format,compress",
+    "stamp": "169114:1798495875"
+  },
+  "images/v2/05-map-tooltip-new-york.png": {
+    "id": "aeS54o2VXi_XZdYd",
+    "width": 1600,
+    "height": 1450,
+    "url": "https://images.prismic.io/data4thepeople/aeS54o2VXi_XZdYd_05-map-tooltip-new-york.png?auto=format,compress",
+    "stamp": "490464:1798495828"
+  },
+  "images/v2/educational-attainment-hero-1680x1080.png": {
+    "id": "9W2JbopjNWthcSuV",
+    "width": 1680,
+    "height": 1080,
+    "url": "https://images.prismic.io/data4thepeople/9W2JbopjNWthcSuV_educational-attainment-hero-1680x1080.png?auto=format,compress",
+    "stamp": "93343:1798495828"
   }
 }

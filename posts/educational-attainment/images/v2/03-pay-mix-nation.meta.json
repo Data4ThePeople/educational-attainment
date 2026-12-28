@@ -1,0 +1,11 @@
+{
+  "title": "Yearly change in median pay by education, 2015 to 2025",
+  "caption": "Percent change a year after inflation, with compounding. Pay is median earnings of people 25 and over who had earnings, in 2025 dollars. The pay index weights each group's median pay by that group's share of all adults 25 and over. It is an index, not a median. The education mix part is in percentage points a year.",
+  "source": "U.S. Census Bureau, American Community Survey 1-year estimates, tables B20004 and B15003; Bureau of Labor Statistics, R-CPI-U-RS",
+  "source_ids": [],
+  "alt": "Bar chart of the yearly change in U.S. median pay after inflation, 2015 to 2025, in 2025 dollars. Less than high school: $29,056 to $34,670, 1.78% a year. High school: $39,528 to $41,466, 0.48%. Some college: $46,851 to $50,003, 0.65%. Bachelor's: $69,410 to $71,709, 0.33%. Graduate: $91,701 to $91,554, flat. Pay index: $52,033 to $57,469, 1.00%, of which 0.49 points from pay within groups and 0.51 from the education mix.",
+  "width": "column",
+  "data_through": "2025",
+  "cadence": "yearly",
+  "method_link": "https://github.com/Data4ThePeople/educational-attainment/blob/main/DATASETS.md"
+}

@@ -1,0 +1,11 @@
+{
+  "title": "Coffee shop revenue, last year to this year",
+  "caption": "Made-up numbers for the coffee shop example. Volume: 11,000 drinks sold in both years. Price: the $0.50 increase applied to last year's sales. Mix: the rest, from selling more of the higher-priced drink.",
+  "source": "Made-up numbers for this example",
+  "source_ids": [],
+  "alt": "Bridge chart of a coffee shop's revenue. Last year's revenue of $82,000 rises by $0 from volume, $5,500 from price and $20,000 from mix to reach this year's revenue of $107,500.",
+  "width": "column",
+  "data_through": "2025",
+  "cadence": "yearly",
+  "method_link": "https://github.com/Data4ThePeople/educational-attainment/blob/main/DATASETS.md"
+}

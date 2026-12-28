@@ -5,8 +5,8 @@ slug: educational-attainment
 date: 2026-11-02
 time: "06:30:00-05:00"
 section: Data 4 Thought
-hero: images/educational-attainment-hero-1680x1080.png
-hero_alt: Headline: About half of the rise in the U.S. pay index lines up with more education. A bridge chart of the pay index after inflation, in 2025 dollars, starts at $52,033 in 2015. Pay within education groups adds $2,589 (48% of the rise) and the change in education mix adds $2,847 (52%), reaching $57,469 in 2025.
+hero: images/v2/educational-attainment-hero-1680x1080.png
+hero_alt: Words: Data story. How rising education changes the story on pay. U.S. pay index after inflation, 2015 to 2025. Data 4 The People. Beside them, a bridge chart: a gray bar for the 2015 pay index, a small blue step for pay within education groups, a slightly larger orange step for the education mix, and a longer gray bar for the 2025 pay index.
 meta_title: Educational Attainment and Pay by County and Metro, 2025
 description: See how education changed from 2015 to 2025 by state, county and metro area, and how about half of U.S. pay index growth lines up with that shift.
 keywords: educational attainment by county, educational attainment by metro area 2025, share of adults with a bachelor's degree by state, 2025 American Community Survey educational attainment, median earnings by education level, pay growth adjusted for inflation by education
@@ -30,8 +30,10 @@ We started with a topic we haven’t yet explored – educational attainment. We
 
 On its own, the educational attainment data is quite encouraging. The share of America with more education is not only rising on the aggregate but is rising just about everywhere. The next chart shows how much education rose in each metro and micro area over the past decade, and the percentage of areas where the rise was statistically significant.
 
-![Dot chart of 391 metro and micro areas showing the change from 2015 to 2025 in the share of adults 25 and over at four levels of education. Most dots sit to the right of zero at every level. The share of areas where the rise passed the Census Bureau's test was 26% for high school or more, 54% for some college or more, 78% for a bachelor's degree or more and 64% for a graduate or professional degree.](images/01-edu-rise-metros.png)
-*Each dot is one of 391 metro and micro areas. Dark blue dots had a rise large enough to pass the Census Bureau's test at 90% confidence.*
+#### Change in education in metro and micro areas, 2015 to 2025
+
+![Dot chart of 391 metro and micro areas showing the change from 2015 to 2025 in the share of adults 25 and over at four levels of education. Most dots sit to the right of zero at every level. Blue dots passed the Census Bureau's test and gray dots did not. The share of areas that passed was 26% for high school or more, 54% for some college or more, 78% for a bachelor's degree or more and 64% for a graduate or professional degree.](images/v2/01-edu-rise-metros.png)
+*Change in the share of adults 25 and over. Each dot is one of 391 metro and micro areas with comparable 2015 and 2025 boundaries. Blue dots had a rise large enough to pass the Census Bureau's test at 90% confidence. Source: U.S. Census Bureau, American Community Survey 1-year estimates, table B15003.*
 
 So that’s fantastic. Story over?
 
@@ -55,8 +57,10 @@ Now what about price? To calculate that, you must apply only the change in prici
 
 So, what explains the remaining $20,000 increase? That is all MIX. The shop sold far more of the expensive items and fewer of the cheaper items. The chart below shows all three pieces.
 
-![Bridge chart of a coffee shop's revenue. Last year's revenue of $82,000 rises by $0 from volume, $5,500 from price and $20,000 from mix to reach this year's revenue of $107,500.](images/02-coffee-bridge.png)
-*Made-up numbers for the coffee shop example.*
+#### Coffee shop revenue, last year to this year
+
+![Bridge chart of a coffee shop's revenue. Last year's revenue of $82,000 rises by $0 from volume, $5,500 from price and $20,000 from mix to reach this year's revenue of $107,500.](images/v2/02-coffee-bridge.png)
+*Made-up numbers for the coffee shop example. Volume: 11,000 drinks sold in both years. Price: the $0.50 increase applied to last year's sales. Mix: the rest, from selling more of the higher-priced drink.*
 
 Notice this provides the shop with different insight than just telling your friend, “Your revenue rose 31%” and letting them guess the reason why. This pinpoints that her success was due to the popularity of the TWMPSML.
 
@@ -66,8 +70,10 @@ I offer this illustration to help understand the problem with pay analysis over 
 
 And so, I added this to the visualization. Just switch the topic from Education to Pay and you can see how much of the increase in pay comes from higher pay within each education group and how much comes from the change in education mix. The following chart shows the summary of this pay and mix analysis for the nation.
 
-![Bar chart of the yearly change in U.S. median pay after inflation, 2015 to 2025, in 2025 dollars. Less than high school: $29,056 to $34,670, 1.78% a year. High school: $39,528 to $41,466, 0.48%. Some college: $46,851 to $50,003, 0.65%. Bachelor's: $69,410 to $71,709, 0.33%. Graduate: $91,701 to $91,554, flat. Pay index: $52,033 to $57,469, 1.00%, of which 0.49 points from pay within groups and 0.51 from the education mix.](images/03-pay-mix-nation.png)
-*Pay is median earnings of people 25 and over who had earnings, in 2025 dollars. Yearly change is the average yearly growth rate over the 10 years, with compounding. The pay index weights each group's median pay by that group's share of all adults 25 and over.*
+#### Yearly change in median pay by education, 2015 to 2025
+
+![Bar chart of the yearly change in U.S. median pay after inflation, 2015 to 2025, in 2025 dollars. Less than high school: $29,056 to $34,670, 1.78% a year. High school: $39,528 to $41,466, 0.48%. Some college: $46,851 to $50,003, 0.65%. Bachelor's: $69,410 to $71,709, 0.33%. Graduate: $91,701 to $91,554, flat. Pay index: $52,033 to $57,469, 1.00%, of which 0.49 points from pay within groups and 0.51 from the education mix.](images/v2/03-pay-mix-nation.png)
+*Percent change a year after inflation, with compounding. Pay is median earnings of people 25 and over who had earnings, in 2025 dollars. The pay index weights each group's median pay by that group's share of all adults 25 and over. It is an index, not a median. The education mix part is in percentage points a year. Source: U.S. Census Bureau, American Community Survey 1-year estimates, tables B20004 and B15003; Bureau of Labor Statistics, R-CPI-U-RS.*
 
 From 2015 to 2025, the pay index rose 1.00% a year after inflation. The index weights each group's median pay by that group's share of adults 25 and over. Pay within most education groups rose more slowly. Median pay rose 0.33% a year for workers with a bachelor's degree and was flat for workers with a graduate or professional degree (down 0.02% a year, a change too small to pass the Census Bureau's test). Only workers without a high school diploma saw their median pay rise faster than the index, at 1.78% a year.
 
@@ -79,8 +85,10 @@ The pay index in the map splits this change into two parts. With the education m
 
 Nationally, growth in the pay index split about evenly between the two parts. That even split does not carry over to each metro and micro area. The next chart shows the split for the 129 areas where both parts pass the test, out of 391 with comparable boundaries.
 
-![Scatter plot of 129 metro and micro areas where both parts of the pay index change pass the test. The horizontal axis is growth from pay within education groups, in percent a year; the vertical axis is growth from the change in education mix, in points a year. The dots are widely scattered. Three are circled: New York sits left of zero on pay with a large mix part, Indianapolis near the line where both parts are equal, and Twin Falls, ID far right with a small mix part.](images/04-pay-mix-metros.png)
-*Each dot is one metro or micro area; the three examples below are circled. The two parts add up to the yearly change in the pay index. Dots above the dashed line have a larger education mix part than pay part. The test for the education mix part is approximate.*
+#### Pay index growth in metro and micro areas, 2015 to 2025
+
+![Scatter plot of 129 metro and micro areas where both parts of the pay index change pass the test. The horizontal axis is growth from pay within education groups, in percent a year; the vertical axis is growth from the change in education mix, in points a year. The dots are widely scattered. Three are circled: New York sits left of zero on pay with a large mix part, Indianapolis near the line where both parts are equal, and Twin Falls, ID far right with a small mix part.](images/v2/04-pay-mix-metros.png)
+*Yearly change after inflation. Each dot is one of the 129 metro or micro areas where both parts pass the test; the three examples below are circled. The two parts add up to the yearly change in the pay index. Dots above the dashed line have a larger education mix part than pay part. The test for the education mix part is approximate. Source: U.S. Census Bureau, American Community Survey 1-year estimates, tables B20004 and B15003; Bureau of Labor Statistics, R-CPI-U-RS.*
 
 Look at how widely the dots are scattered. Yet again we see that analyzing America from the top down tells us little about America's communities. Three examples show the range.
 
@@ -96,10 +104,12 @@ First, don’t walk away from this analysis thinking that the less than high sch
 
 But then I find it fascinating that people with more education mostly saw smaller pay increases over the past decade. If you had a graduate degree, median pay just kept pace with inflation and that’s it. And that’s just the national story. Use the tool and start exploring each metro area or county.
 
-To see the split for your area, set Topic to Pay and Show to the level you want (states, counties, or metro and micro areas). In the Pay menu, pick "Pay index growth from the change in education mix" or "Pay index growth from the change in pay within education groups." Then hover over or tap your area. The box that pops up shows the pay index's yearly change, its two parts, and whether each passes the test. The screenshot below shows the box for New York.
+To see the split for your area, set Topic to Pay and Show to the level you want (states, counties, or metro and micro areas). In the Pay menu, pick "Pay index growth from the change in education mix" or "Pay index growth from the change in pay within education groups." Then hover over or tap your area. The box that pops up shows the pay index's yearly change, its two parts, and whether each passes the test. The picture below shows the numbers in the box for New York.
 
-![Screenshot of the interactive map with the New York-Newark-Jersey City metro area highlighted and its pop-up box open. The box shows median pay for all workers up 0.73% a year, the pay index up 0.46% a year, pay within education groups down 0.20% a year, and the education mix part up 0.65 points a year, with each change passing the test.](images/05-map-tooltip-new-york.png)
-*The pop-up box for New York on the map's pay view.*
+#### What the map shows for New York
+
+![Map of metro and micro areas in the eastern half of the United States with the New York-Newark-Jersey City metro area outlined, above a box with its numbers. The box shows median pay for all workers up 0.73% a year, the pay index up 0.46% a year, pay within education groups down 0.20% a year, and the education mix part up 0.65 points a year, with each change passing the test.](images/v2/05-map-tooltip-new-york.png)
+*The numbers in the pop-up box for New York on the map's pay view, 2015 to 2025, after inflation. Pts means percentage points a year, and an asterisk marks an approximate test. Darker blue areas have a larger education mix part. Hatched areas do not pass the test, and gray areas have no comparable values. Source: U.S. Census Bureau, American Community Survey 1-year estimates, tables B20004 and B15003; Bureau of Labor Statistics, R-CPI-U-RS.*
 
 It’s fascinating to see how different pay increases are at different levels of educational attainment in different parts of the country.
 

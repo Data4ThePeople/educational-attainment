@@ -65,3 +65,4 @@ None.
 - 2026-11-02 SOCIAL.md drafted (X and LinkedIn).
 - 2026-11-02 Map gains a "Pay index growth, total" view (approximate total test, same as the pop-up). Social animation social/pay-index-maps.gif cycles total, within groups, education mix. SOCIAL.md updated.
 - 2026-11-02 Social GIF frames share one color scale (steps 0.5 and 1) and one palette.
+- 2026-12-28 Redesign: educational-attainment moved to the new site design (5 new pictures with titles, captions and alt text, new cover, 1 approved text edit). POST.md now follows the live page's wording. Pushed to Prismic as a draft in the Migration Release; Eric publishes it. New pictures are in images/v2/.

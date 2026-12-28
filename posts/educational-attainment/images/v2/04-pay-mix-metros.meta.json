@@ -1,0 +1,11 @@
+{
+  "title": "Pay index growth in metro and micro areas, 2015 to 2025",
+  "caption": "Yearly change after inflation. Each dot is one of the 129 metro or micro areas where both parts pass the test; the three examples below are circled. The two parts add up to the yearly change in the pay index. Dots above the dashed line have a larger education mix part than pay part. The test for the education mix part is approximate.",
+  "source": "U.S. Census Bureau, American Community Survey 1-year estimates, tables B20004 and B15003; Bureau of Labor Statistics, R-CPI-U-RS",
+  "source_ids": [],
+  "alt": "Scatter plot of 129 metro and micro areas where both parts of the pay index change pass the test. The horizontal axis is growth from pay within education groups, in percent a year; the vertical axis is growth from the change in education mix, in points a year. The dots are widely scattered. Three are circled: New York sits left of zero on pay with a large mix part, Indianapolis near the line where both parts are equal, and Twin Falls, ID far right with a small mix part.",
+  "width": "wide",
+  "data_through": "2025",
+  "cadence": "yearly",
+  "method_link": "https://github.com/Data4ThePeople/educational-attainment/blob/main/DATASETS.md"
+}

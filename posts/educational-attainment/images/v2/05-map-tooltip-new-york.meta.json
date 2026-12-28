@@ -1,0 +1,11 @@
+{
+  "title": "What the map shows for New York",
+  "caption": "The numbers in the pop-up box for New York on the map's pay view, 2015 to 2025, after inflation. Pts means percentage points a year, and * marks an approximate test. Darker blue areas have a larger education mix part; hatched areas do not pass the test.",
+  "source": "U.S. Census Bureau, American Community Survey 1-year estimates, tables B20004 and B15003; Bureau of Labor Statistics, R-CPI-U-RS",
+  "source_ids": [],
+  "alt": "Map of metro and micro areas in the eastern half of the United States with the New York-Newark-Jersey City metro area outlined, above a box with its numbers. The box shows median pay for all workers up 0.73% a year, the pay index up 0.46% a year, pay within education groups down 0.20% a year, and the education mix part up 0.65 points a year, with each change passing the test.",
+  "width": "column",
+  "data_through": "2025",
+  "cadence": "yearly",
+  "method_link": "https://github.com/Data4ThePeople/educational-attainment/blob/main/DATASETS.md"
+}
