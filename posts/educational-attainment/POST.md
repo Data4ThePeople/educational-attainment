@@ -28,6 +28,8 @@ We started with a topic we haven’t yet explored – educational attainment. We
 
 ## Education is rising in most places
 
+::: spacer 5px
+
 On its own, the educational attainment data is quite encouraging. The share of America with more education is not only rising on the aggregate but is rising just about everywhere. The next chart shows how much education rose in each metro and micro area over the past decade, and the percentage of areas where the rise was statistically significant.
 
 #### Change in education in metro and micro areas, 2015 to 2025
@@ -42,6 +44,8 @@ Not so fast. This got me thinking about how people (including myself) analyze pa
 But if educational attainment is changing so dramatically, is it appropriate to draw any conclusions from the changes without adjusting them for variables like educational attainment? Probably not. To explain why, we need to talk about a concept the corporate finance world calls “mix.”
 
 ## A mixed-up coffee shop
+
+::: spacer 5px
 
 Let’s say you are hired to do revenue analysis for your friend’s coffee shop. Luckily, the shop only has two products – drip coffee and a triple-whip mocha pumpkin spiced matcha latte (TWMPSML for short).
 
@@ -66,6 +70,8 @@ Notice this provides the shop with different insight than just telling your frie
 
 ## Pay and the education mix
 
+::: spacer 5px
+
 I offer this illustration to help understand the problem with pay analysis over time when there are major underlying demographic (i.e., mix) changes in a community. Increased pay in a community could be driven by better educational attainment (i.e., more college grads) rather than companies increasing pay within a fixed level of educational attainment.
 
 And so, I added this to the visualization. Just switch the topic from Education to Pay and you can see how much of the increase in pay comes from higher pay within each education group and how much comes from the change in education mix. The following chart shows the summary of this pay and mix analysis for the nation.
@@ -83,6 +89,8 @@ The pay index in the map splits this change into two parts. With the education m
 
 ## Pay and the mix, area by area
 
+::: spacer 5px
+
 Nationally, growth in the pay index split about evenly between the two parts. That even split does not carry over to each metro and micro area. The next chart shows the split for the 129 areas where both parts pass the test, out of 391 with comparable boundaries.
 
 #### Pay index growth in metro and micro areas, 2015 to 2025
@@ -97,6 +105,8 @@ Look at how widely the dots are scattered. Yet again we see that analyzing Ameri
 - **Twin Falls, ID:** The pay index rose 3.24% a year. Almost all of it, 3.06% a year, came from pay within education groups. The education mix added 0.18 points a year.
 
 ## The bottom line
+
+::: spacer 5px
 
 Here are a few takeaways.
 
